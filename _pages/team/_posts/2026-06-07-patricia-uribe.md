@@ -1,9 +1,9 @@
 ---
 layout: member
-category: undergraduate
+category: phd-student
 title: Patricia Castro Uribe
 image: Uribe_Patricia.jpg
-role: Undergraduate student researcher
+role: PhD Student
 permalink: 
 social:
   twitter:
